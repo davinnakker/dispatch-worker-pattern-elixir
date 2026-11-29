@@ -6,7 +6,7 @@ This is a dispatch worker concurrency pattern that I plan to implement in a dist
 
 My purpose in writing this software was to understand the concurrency model of elixir and see how message passing works between processes. This helped me see how state can be made without mutability through recursion. 
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/l4CCrLxFvhs)
 
 # Development Environment
 

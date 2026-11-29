@@ -21,3 +21,4 @@ send(dispatch_pid, {:command, :camera, {:record}})
 send(dispatch_pid, {:command, :sensor, {:start}})
 send(dispatch_pid, {:command, :camera, {:stop}}) # unknown command
 send(dispatch_pid, {:command, :sensor, {:read}})
+Process.sleep(1000)
